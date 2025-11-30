@@ -1,4 +1,4 @@
-# RF-Clown: An Educational RF Jamming Project
+# RF Jamming Project (Underdevelopment)
 
 This repository contains the hardware and software for the RF-Clown, an open-source device for experimenting with RF jamming on 2.4 GHz (Wi-Fi/Bluetooth) and sub-GHz frequencies.
 
